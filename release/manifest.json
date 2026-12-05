@@ -1,0 +1,19 @@
+{
+    "name": "腕账同步",
+    "icon": "icon.png",
+    "version": "0.1.0",
+    "description": "查看手环「腕账」的记录，导出表格，备份与恢复。",
+    "author": "Wildchiken",
+    "website": "https://github.com/Wildchiken/WristLedger-Sync-AstroBox-Plugin",
+    "entry": "wristledger_sync.wasm",
+    "wasi_version": 2,
+    "api_level": 3,
+    "permissions": [
+        "device",
+        "interconnect",
+        "register_interconnect_recv",
+        "thirdpartyapp",
+        "clipboard.write"
+    ],
+    "additional_files": []
+}
